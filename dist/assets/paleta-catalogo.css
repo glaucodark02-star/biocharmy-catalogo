@@ -1,0 +1,31 @@
+/* Base da marca: cores dos produtos ficam nas imagens, não na interface. */
+:root {
+  --paper: #f8f6f2;
+  --ink: #242321;
+  --muted: #59544e;
+  --surface: #ece8e1;
+  --rule: #d8d0c5;
+  --button: #292725;
+  --focus: #63554a;
+}
+body { background: var(--paper); color: var(--ink); }
+.hero, .feature { background: var(--surface); color: var(--ink); }
+.current, .intro .eyebrow, .opening .eyebrow, .opening p,
+.copy .eyebrow, .copy p, .section > .eyebrow, .line-section > .eyebrow {
+  color: var(--muted);
+}
+.cta { background: var(--button); color: #fff; }
+.cta:hover { background: #45413c; }
+.jump a:hover { background: var(--surface); }
+.hero img, .feature-picture, .feature img, .sku img { background-color: #ded8ce; }
+:focus-visible { outline-color: var(--focus); }
+/* Menu, navegação de contexto e ações consistentes em todas as páginas. */
+.site-nav{display:flex;gap:clamp(.7rem,4vw,2rem);align-items:center}
+.site-nav a{padding:.6rem 0;border-bottom:2px solid transparent;text-decoration:none;color:var(--ink);font-weight:650}
+.site-nav a[aria-current],.site-nav a:hover{border-color:var(--ink);text-decoration:none}
+.trail{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:1rem auto;color:var(--muted);font-size:.91rem}
+.trail a{text-decoration:underline;text-underline-offset:.15em}
+.ui-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.7rem 1.15rem;background:var(--button);color:#fff;border:1px solid var(--button);text-decoration:none;font-weight:680;line-height:1.25}
+.ui-cta:hover{background:#48423d;text-decoration:none}
+.ui-cta.secondary{background:transparent;color:var(--ink);border-color:#8a8177}
+.ui-cta.secondary:hover{background:var(--surface)}
