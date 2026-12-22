@@ -1,0 +1,1 @@
+{"name":"biocharmy-catalogo","private":true,"scripts":{"build":"cat parts/*.txt > index.html"}}
